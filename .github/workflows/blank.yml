@@ -1,0 +1,27 @@
+import tkinter as tk
+
+def calculate_total():
+    total_cost = 0
+    total_calories = 0
+    ...
+
+root = tk.Tk()
+root.title("Thanksgiving Menu Selector")
+root.geometry("400x300")
+
+
+tk.Label(root, text="Select your dishes:").grid(column=3, row=0)
+tk.Label(root, text="Main dish:").grid(column=1, row=1)
+tk.Label(root, text="Sides (up to 3):").grid(column=3, row=1)
+tk.Label(root, text="Desserts (up to 2):").grid(column=5, row=1)
+main_var = tk.BooleanVar()
+side_var = tk.BooleanVar()
+dess_var = tk.BooleanVar()
+tk.Listbox(root).grid(column=1, row=2)
+tk.Listbox(root).grid(column=3, row=2)
+tk.Listbox(root).grid(column=5, row=2)
+tk.Button(root, text="Calculate Total", command=calculate_total).grid(column=3, row=3)
+result_label = tk.Label(root, text="")
+result_label.grid()
+
+root.mainloop()
